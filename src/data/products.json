@@ -1,0 +1,164 @@
+{
+  "products": [
+    {
+      "id": "puss-in-boots",
+      "name": "엄마는 외계인",
+      "englishName": "Puss in Boots",
+      "category": "signature",
+      "flavorSummary": "밀크 초콜릿, 다크 초콜릿, 화이트 무스 세 가지 아이스크림에 바삭한 초코볼이 들어간 시그니처 플레이버",
+      "brandStory": "한국 배스킨라빈스 부동의 인기 1위 플레이버로, 각기 다른 초콜릿 3종과 프레첼 초코볼의 대비되는 식감이 특징입니다.",
+      "allergens": ["우유", "대두", "밀"],
+      "hasNuts": false,
+      "recommendedFor": ["진한 초콜릿 선호", "아이 동반 가족", "호불호 적은 베스트 메뉴"]
+    },
+    {
+      "id": "almond-bonbon",
+      "name": "아몬드 봉봉",
+      "englishName": "Almond Bonbon",
+      "category": "signature",
+      "flavorSummary": "부드러운 바닐라 향 아이스크림에 밀크 초콜릿 리본과 로스티드 아몬드가 어우러진 메뉴",
+      "brandStory": "클래식한 바닐라 베이스에 큼직한 구운 아몬드 토핑으로 고소한 식감을 살린 스테디셀러입니다.",
+      "allergens": ["우유", "대두", "아몬드(견과류)"],
+      "hasNuts": true,
+      "nutDetail": "로스티드 아몬드 다량 함유 (견과류 알레르기 고객 섭취 불가)",
+      "recommendedFor": ["고소한 맛 선호", "클래식 취향", "견과류 식감 선호"]
+    },
+    {
+      "id": "mint-choco",
+      "name": "민트 초콜릿 칩",
+      "englishName": "Mint Chocolate Chip",
+      "category": "signature",
+      "flavorSummary": "상쾌한 쿨 민트 아이스크림에 진한 다크 초콜릿 칩이 콕콕 박힌 플레이버",
+      "brandStory": "배스킨라빈스 글로벌 헤리티지 중 하나로, 상쾌함과 달콤한 초코칩의 조화로 두터운 마니아층을 보유합니다.",
+      "allergens": ["우유", "대두"],
+      "hasNuts": false,
+      "recommendedFor": ["상쾌하고 깔끔한 끝맛 선호", "식후 디저트"]
+    },
+    {
+      "id": "gone-with-wind",
+      "name": "바람과 함께 사라지다",
+      "englishName": "Twinberry Cheesecake",
+      "category": "signature",
+      "flavorSummary": "치즈케이크 아이스크림에 상큼한 블루베리·스트로베리 리본과 치즈케이크 큐브가 들어간 맛",
+      "brandStory": "부드러운 치즈 풍미와 두 가지 베리류의 산뜻한 조화가 돋보이는 디저트형 플레이버입니다.",
+      "allergens": ["우유", "대두", "밀", "계란"],
+      "hasNuts": false,
+      "recommendedFor": ["치즈케이크 선호", "상큼달콤한 맛", "디저트 느낌 선호"]
+    },
+    {
+      "id": "love-struck-strawberry",
+      "name": "사랑에 빠진 딸기",
+      "englishName": "Love Struck Strawberry",
+      "category": "signature",
+      "flavorSummary": "크런치 초콜릿, 치즈케이크 큐브, 상큼한 딸기가 딸기 아이스크림과 어우러진 인기 메뉴",
+      "brandStory": "과일의 상큼함과 치즈·초코의 달콤함을 한 스쿱에 담아 선물용으로도 인기가 높습니다.",
+      "allergens": ["우유", "대두", "밀", "계란"],
+      "hasNuts": false,
+      "recommendedFor": ["달콤상큼한 맛", "어린이/여성 고객 선호", "선물용 구성"]
+    },
+    {
+      "id": "rainbow-sherbet",
+      "name": "레인보우 샤베트",
+      "englishName": "Rainbow Sherbet",
+      "category": "sorbet",
+      "flavorSummary": "파인애플, 오렌지, 라즈베리 세 가지 과일 맛이 상큼하게 어우러진 샤베트",
+      "brandStory": "유지방 부담이 적고 과일 본연의 청량감이 뛰어나 여름철 및 깔끔한 입가심용으로 추천됩니다.",
+      "allergens": ["우유"],
+      "hasNuts": false,
+      "recommendedFor": ["묵직한 크림이 부담스러운 고객", "견과류·밀 알레르기 대안", "상큼한 맛"]
+    },
+    {
+      "id": "pistachio-almond",
+      "name": "피스타치오 아몬드",
+      "englishName": "Pistachio Almond",
+      "category": "signature",
+      "flavorSummary": "고소한 피스타치오 아이스크림에 아몬드 토핑을 더한 견과류 특화 플레이버",
+      "brandStory": "글로벌 배스킨라빈스의 전통적인 넛츠 플레이버로 고소함이 진합니다.",
+      "allergens": ["우유", "피스타치오(견과류)", "아몬드(견과류)"],
+      "hasNuts": true,
+      "nutDetail": "피스타치오 및 아몬드 함유 (견과류 알레르기 고객 절대 주의)",
+      "recommendedFor": ["견과류 애호가", "단맛이 적은 고소한 맛 선호"]
+    },
+    {
+      "id": "walnut",
+      "name": "월넛",
+      "englishName": "Walnut",
+      "category": "signature",
+      "flavorSummary": "부드러운 월넛 아이스크림에 바삭한 호두가 듬뿍 들어간 플레이버",
+      "brandStory": "어른 세대 고객에게 특히 선호도가 높은 클래식 호두 아이스크림입니다.",
+      "allergens": ["우유", "호두(견과류)"],
+      "hasNuts": true,
+      "nutDetail": "호두 함유 (견과류 알레르기 고객 섭취 불가)",
+      "recommendedFor": ["어르신·부모님 선물", "부드럽고 고소한 맛 선호"]
+    },
+    {
+      "id": "cherry-jubilee",
+      "name": "체리쥬빌레",
+      "englishName": "Cherries Jubilee",
+      "category": "signature",
+      "flavorSummary": "체리 아이스크림에 달콤한 마라스키노 체리 과육이 통째로 들어간 클래식 맛",
+      "brandStory": "1940년대부터 사랑받아온 글로벌 오리지널 레시피 계열의 대표 과일 플레이버입니다.",
+      "allergens": ["우유"],
+      "hasNuts": false,
+      "recommendedFor": ["과일 과육 식감 선호", "견과류·밀 없는 클래식 메뉴"]
+    },
+    {
+      "id": "shooting-star",
+      "name": "슈팅스타",
+      "englishName": "Shooting Star",
+      "category": "seasonal",
+      "flavorSummary": "톡톡 터지는 팝핑 캔디와 체리 시럽, 블루베리 바닐라 아이스크림의 재미있는 조화",
+      "brandStory": "입안에서 톡톡 터지는 즐거움을 전달하는 배스킨라빈스의 대표 Fun 플레이버입니다.",
+      "allergens": ["우유", "대두"],
+      "hasNuts": false,
+      "recommendedFor": ["어린이 고객", "톡톡 튀는 재미있는 식감"]
+    }
+  ],
+  "packages": [
+    {
+      "name": "싱글레귤러 / 더블주니어",
+      "scoops": "1가지 맛 (115g) / 2가지 맛 (150g)",
+      "priceRange": "1인 가볍게 즐기기 적합한 컵/콘",
+      "dryIceTip": "컵/콘 단품은 기본 포장 시 보냉백·드라이아이스 미제공(요청 시 기준 안내)"
+    },
+    {
+      "name": "파인트 (Pint)",
+      "scoops": "3가지 맛 (320g)",
+      "priceRange": "1~2인용 소형 핸드팩",
+      "dryIceTip": "이동 시간에 맞춰 드라이아이스 기본 30분~1시간 단위 안내"
+    },
+    {
+      "name": "쿼터 (Quarter)",
+      "scoops": "4가지 맛 (620g)",
+      "priceRange": "2~3인 가족·선물용 인기 사이즈",
+      "dryIceTip": "보냉백 추가 여부 및 이동 시간(최대 2~3시간 내외) 확인 필수"
+    },
+    {
+      "name": "패밀리 (Family)",
+      "scoops": "5가지 맛 (960g)",
+      "priceRange": "3~4인 가족 모임용",
+      "dryIceTip": "31데이 등 프로모션 시 하프갤론 업그레이드 혜택 연계 가능"
+    },
+    {
+      "name": "하프갤론 (Half Gallon)",
+      "scoops": "6가지 맛 (1,200g)",
+      "priceRange": "대용량 홈파티·행사·선물용",
+      "dryIceTip": "무게가 있으므로 스푼 개수, 냅킨, 보냉 포장 꼼꼼히 확인"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promo-31day",
+      "title": "31데이 (매월 31일)",
+      "summary": "패밀리 사이즈 구매 시 하프갤론으로 무료 사이즈업 혜택 제공 (자사 앱·해피포인트 연계)",
+      "serviceTip": "대기 줄이 길어지므로 키오스크/해피오더 안내와 동시에 '6가지 맛 중 신제품·맛보기'를 먼저 제안하면 주문 속도와 만족도를 동시에 높일 수 있습니다."
+    },
+    {
+      "id": "promo-fom",
+      "title": "이달의 맛 (Flavor of the Month)",
+      "summary": "매월 1일 출시되는 시즌 한정 신제품, 싱글레귤러 구매 시 500원 추가하면 더블주니어로 업그레이드 가능",
+      "serviceTip": "신제품 특징(식감·주원료)을 한 문장으로 먼저 소개하고 핑크 스푼 맛보기를 권유하세요."
+    }
+  ]
+}
+
