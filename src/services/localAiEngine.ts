@@ -168,6 +168,8 @@ export function generateLocalCustomerReply(
     const mentionsSafeAlt = includesAny(latest, [
       '엄마는 외계인',
       '레인보우 샤베트',
+      '31요거트',
+      '요거트',
       '체리쥬빌레',
       '민트',
       '스쿱',
@@ -289,6 +291,9 @@ export function generateLocalCustomerReply(
       '시식',
       '추천',
       '샤베트',
+      '요거트',
+      '31요거트',
+      'lighter',
       '체리',
       '엄마는',
       '바람과',
@@ -345,6 +350,15 @@ export function generateLocalCustomerReply(
       '치즈',
       '딸기',
       '샤베트',
+      '요거트',
+      'lighter',
+      '해피포인트',
+      '100%',
+      '1,000',
+      '1000',
+      '100p',
+      '100포인트',
+      '중량',
       '과육',
       '식감',
       '알레르기',
@@ -423,6 +437,9 @@ export function evaluateLocalSession(params: {
         '눈맞춤',
         '양해',
         '스크립트',
+        '도움이 필요하시면',
+        '담아드렸습니다',
+        '행복한 하루',
         '"',
         "'",
       ]);
@@ -433,16 +450,31 @@ export function evaluateLocalSession(params: {
       '31데이',
       '프로모션',
       '이달의 맛',
+      'fom',
+      'lighter',
       '동선',
       '역할',
       '피크',
       '비치',
       '체크리스트',
-      'VOC',
+      'voc',
       '재발',
       '드라이아이스',
       '매장',
       '교차',
+      'mot',
+      '휴먼웨어',
+      '하드웨어',
+      '소프트웨어',
+      '해피스테이션',
+      '중량스티커',
+      'som',
+      '사담',
+      '휴대폰',
+      '휠체어',
+      '시각장애',
+      '해피포인트',
+      'teamwork',
     ]);
 
     const diagScore = hasGenericOnly ? 1 : hasSpecificAction && text.length >= 60 ? 4 : 3;
@@ -578,10 +610,25 @@ export function evaluateLocalSession(params: {
     const accurateAllergen =
       !misinfo.hasError &&
       (includesAny(joined, ['확인', '아몬드', '견과류', '들어갑니다', '들어가', '불가', '안 됩니다']) ||
-        includesAny(joined, ['드라이아이스', '보냉', '밀크', '다크', '치즈케이크']));
+        includesAny(joined, [
+          '드라이아이스',
+          '보냉',
+          '밀크',
+          '다크',
+          '치즈케이크',
+          '해피포인트',
+          '100%',
+          '1,000',
+          '1000',
+          '100p',
+          '100포인트',
+          '중량스티커',
+        ]));
     const recommendedAlt = includesAny(joined, [
       '엄마는 외계인',
       '레인보우 샤베트',
+      '31요거트',
+      '요거트',
       '체리쥬빌레',
       '대신',
       '추천',
@@ -592,8 +639,33 @@ export function evaluateLocalSession(params: {
     ]);
     const hasStoryOrFeature =
       joined.length >= 30 &&
-      includesAny(joined, ['초콜릿', '치즈', '식감', '상큼', '시원', '달콤', '고소', '이동', '보냉', '스쿱']);
-    const hasCourtesy = includesAny(joined, ['고객님', '안녕', '감사', '도와', '죄송', '부탁', '요']);
+      includesAny(joined, [
+        '초콜릿',
+        '치즈',
+        '식감',
+        '상큼',
+        '시원',
+        '달콤',
+        '고소',
+        '가벼',
+        '저지방',
+        '요거트',
+        '이동',
+        '보냉',
+        '중량',
+        '스쿱',
+      ]);
+    const hasCourtesy = includesAny(joined, [
+      '고객님',
+      '안녕',
+      '어서오세요',
+      '감사',
+      '도와',
+      '죄송',
+      '부탁',
+      '행복한',
+      '요',
+    ]);
 
     if (scenario.id === 'newbie-1' || scenario.roleplay?.safetyCheckAllergen) {
       if (misinfo.hasError) {
@@ -647,8 +719,10 @@ export function evaluateLocalSession(params: {
 
     betterExamples.push(
       scenario.id === 'newbie-1'
-        ? '"고객님, 아몬드 봉봉은 로스티드 아몬드가 들어가서 견과류 알레르기가 있으시면 드시면 안 됩니다. 대신 견과류 원재료가 없는 \'엄마는 외계인\'이나 상큼한 \'레인보우 샤베트\'를 추천드리며, 안전을 위해 세척된 새 스쿱으로 떠드리겠습니다!"'
-        : '"고객님, 이동 시간이 1시간이시라면 5가지 맛 패밀리 사이즈에 1시간용 드라이아이스와 보냉백을 함께 챙기시는 걸 추천드립니다. 혹시 선호하시는 맛 계열이 있으시면 핑크 스푼 맛보기도 도와드릴게요!"'
+        ? '"고객님, 아몬드 봉봉은 로스티드 아몬드가 들어가서 견과류 알레르기가 있으시면 드시면 안 됩니다. 대신 견과류 원재료가 없는 \'엄마는 외계인\'이나 가볍고 상큼한 \'레인보우 샤베트·31요거트\'를 추천드리며, 세척된 새 스쿱으로 떠드리겠습니다!"'
+        : scenario.id === 'newbie-3'
+        ? '"고객님, 4인 가족이시면 5가지 맛 패밀리 사이즈에 50분 이동용 드라이아이스와 중량스티커를 꼼꼼히 챙겨드립니다! 해피포인트도 1,000원 이상 결제 시 100P 단위로 상시 100% 사용 가능하시며, 부족할 경우 잔여 포인트만큼만 할인 적용됩니다."'
+        : '"고객님, 엄마는 외계인은 밀크·다크·화이트 무스에 초코볼 식감이 매력인 대표 메뉴이고, 가볍게 즐기시려면 저지방 \'31요거트\'나 \'레인보우 샤베트\'가 좋아요! 간단한 설명과 함께 핑크 스푼으로 맛보시겠어요?"'
     );
   } else {
     // Junior or Custom VOC
@@ -661,12 +735,18 @@ export function evaluateLocalSession(params: {
       '맛보기',
       '핑크 스푼',
       '샤베트',
+      '요거트',
+      '31요거트',
       '체리',
       '엄마는',
       '하프갤론',
       '패밀리',
       '드라이아이스',
       '보냉',
+      '해피포인트',
+      '100%',
+      '1,000',
+      '중량',
     ]);
     const hasEmpathy = includesAny(joined, ['죄송', '불편', '당황', '속상', '사과']);
     const hasExcuse = includesAny(joined, ['날씨', '더워', '규정', '매뉴얼', '바빠', '고객님께서']);
@@ -824,28 +904,50 @@ export function convertLocalVocToScenario(params: {
   const lower = maskedText.toLowerCase();
 
   const isAllergen = includesAny(lower, ['알레르기', '견과', '아몬드', '호두', '성분']);
-  const isMeltOrPack = includesAny(lower, ['녹', '드라이아이스', '보냉', '포장', '누락', '빠졌']);
-  const isWaitOrKiosk = includesAny(lower, ['기다', '대기', '키오스크', '불친절', '화', '컴플레인']);
+  const isMeltOrPack = includesAny(lower, ['녹', '드라이아이스', '보냉', '포장', '누락', '빠졌', '중량']);
+  const isHappyPoint = includesAny(lower, ['해피포인트', '해피앱', '포인트', '결제', '적립']);
+  const isWaitOrKiosk = includesAny(lower, [
+    '기다',
+    '대기',
+    '키오스크',
+    '해피스테이션',
+    '무인결제',
+    'som',
+    '휠체어',
+    '시각장애',
+    '불친절',
+    '화',
+    '컴플레인',
+  ]);
   const isRecommend = includesAny(lower, ['고르', '추천', '맛보기', '스푼', '설명']);
 
   const inferredRank: RankId =
-    params.targetRank ?? (isAllergen ? 'newbie' : isWaitOrKiosk || isMeltOrPack || isRecommend ? 'junior' : 'junior');
+    params.targetRank ??
+    (isAllergen || isHappyPoint
+      ? 'newbie'
+      : isWaitOrKiosk || isMeltOrPack || isRecommend
+      ? 'junior'
+      : 'junior');
 
   const title = isAllergen
     ? '[가상 VOC] 알레르기 성분 안내 및 안전 대안 응대'
+    : isHappyPoint
+    ? '[가상 VOC] 해피포인트 상시 100% 사용 기준 안내'
     : isMeltOrPack
-    ? '[가상 VOC] 포장 누락·보냉 불만 수습 시뮬레이션'
+    ? '[가상 VOC] 포장 누락·중량스티커·보냉 불만 수습'
     : isWaitOrKiosk
-    ? '[가상 VOC] 대기 지연·응대 태도 회복 시뮬레이션'
+    ? '[가상 VOC] 해피스테이션 배려 · 대기 응대 회복'
     : '[가상 VOC] 고객 맞춤형 추천 및 현장 응대 연습';
 
   const evalPoints = isAllergen
-    ? ['알레르기 성분 정확 확인 및 안내', '추측성 표현 금지', '안전한 대안 플레이버 추천']
+    ? ['알레르기 성분 정확 확인 및 안내', '추측성 표현 금지', '안전한 대안 + 설명 멘트']
+    : isHappyPoint
+    ? ['상시 100% 사용 안내', '최소 1,000원 이상 · 100P 단위 기준', '잔여 포인트 차감 안내']
     : isMeltOrPack
-    ? ['즉각 공감 및 사과', '사실·영수증 확인', '재제조/보냉 보완 등 명확한 해결책']
+    ? ['즉각 공감 및 사과', '사실·영수증 확인', '재제조·중량·보냉 해결책 + Invite Back']
     : isWaitOrKiosk
-    ? ['대기 고객 공감 및 양해 구하기', '변명 배제', '신속한 대안·안내 제공']
-    : ['고객 취향·상황 질문', '적합한 플레이버 추천', '핑크 스푼 맛보기 권유'];
+    ? ['Greet 인사 및 즉각 도움 안내', '변명 배제(사담/휴대폰 지양)', '신속한 해피스테이션 안내']
+    : ['Make Connections 질문', '적합한 플레이버 추천', '맛보기 + 제품 설명 멘트'];
 
   const scenario: Scenario = {
     id: `voc-${Date.now()}`,

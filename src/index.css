@@ -1,17 +1,18 @@
 :root {
-  --br-pink: #e91e78;
-  --br-pink-dark: #c81463;
-  --br-pink-soft: #fff0f6;
-  --br-pink-border: #fbcfe8;
-  --br-navy: #0d2b56;
-  --br-navy-soft: #eef4ff;
-  --bg-page: #f3f1f7;
-  --bg-app: #faf9fc;
+  --br-pink: #ec1577;
+  --br-pink-vivid: #ff2e8b;
+  --br-pink-dark: #c50e61;
+  --br-pink-soft: #ffe6f1;
+  --br-pink-border: #f9b8d7;
+  --br-navy: #142b54;
+  --br-navy-soft: #fdf0f7;
+  --bg-page: #fde6f1;
+  --bg-app: #fff7fa;
   --surface: #ffffff;
-  --text-main: #18181b;
-  --text-sub: #52525b;
-  --text-muted: #71717a;
-  --border: #e5e2ec;
+  --text-main: #1f1622;
+  --text-sub: #574558;
+  --text-muted: #7f6b80;
+  --border: #f5d4e4;
   --success: #0d9488;
   --success-bg: #f0fdfa;
   --warning: #d97706;
@@ -21,8 +22,8 @@
   --radius-sm: 10px;
   --radius-md: 14px;
   --radius-lg: 18px;
-  --shadow-sm: 0 1px 3px rgba(13, 43, 86, 0.06);
-  --shadow-md: 0 6px 20px rgba(13, 43, 86, 0.08);
+  --shadow-sm: 0 2px 8px rgba(236, 21, 119, 0.06);
+  --shadow-md: 0 6px 20px rgba(236, 21, 119, 0.11);
   font-family: 'Pretendard Variable', 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo',
     'Malgun Gothic', system-ui, sans-serif;
   line-height: 1.5;
@@ -36,7 +37,7 @@
 
 body {
   margin: 0;
-  background: radial-gradient(circle at top right, #fde8f2 0%, var(--bg-page) 45%, #eaf0fb 100%);
+  background: radial-gradient(circle at top right, #ffd1e6 0%, #fde8f2 45%, #fff5f9 100%);
   min-height: 100svh;
   color: var(--text-main);
 }
@@ -56,21 +57,30 @@ select {
   display: flex;
   flex-direction: column;
   position: relative;
-  box-shadow: 0 0 40px rgba(13, 43, 86, 0.09);
+  box-shadow: 0 0 42px rgba(236, 21, 119, 0.12);
 }
 
 .app-header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
-  padding: 12px 16px;
+  background: var(--br-pink);
+  color: #ffffff;
+  border-bottom: 1.5px solid var(--br-pink-dark);
+  padding: 11px 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  box-shadow: 0 3px 12px rgba(236, 21, 119, 0.22);
+}
+
+.header-brand-title {
+  font-size: 16.5px;
+  font-weight: 900;
+  letter-spacing: -0.3px;
+  line-height: 1.2;
+  color: #ffffff;
 }
 
 .brand-mark {
@@ -93,6 +103,17 @@ select {
   flex-shrink: 0;
 }
 
+.brand-logo-img {
+  width: 44px;
+  height: 44px;
+  padding: 3px;
+  border-radius: 12px;
+  background: #ffffff;
+  object-fit: contain;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
 .app-main {
   flex: 1;
   padding: 16px 16px 88px;
@@ -105,9 +126,9 @@ select {
   position: sticky;
   bottom: 0;
   z-index: 20;
-  background: rgba(255, 255, 255, 0.96);
+  background: rgba(255, 245, 250, 0.96);
   backdrop-filter: blur(10px);
-  border-top: 1px solid var(--border);
+  border-top: 1.5px solid var(--br-pink-border);
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
@@ -146,8 +167,8 @@ select {
 }
 
 .card-highlight {
-  background: linear-gradient(135deg, #fff5f9 0%, #ffffff 65%, #f2f6ff 100%);
-  border: 1px solid var(--br-pink-border);
+  background: linear-gradient(135deg, #ffe3f0 0%, #fff6fa 60%, #ffeef6 100%);
+  border: 1.5px solid var(--br-pink-border);
 }
 
 .btn {
@@ -195,7 +216,8 @@ select {
 }
 
 .btn-secondary:hover:not(:disabled) {
-  background: #f8f7fb;
+  background: #fff0f6;
+  border-color: var(--br-pink-border);
 }
 
 .btn-ghost {
@@ -280,14 +302,14 @@ select {
 .progress-track {
   width: 100%;
   height: 8px;
-  background: #ece8f3;
+  background: #f8dce9;
   border-radius: 999px;
   overflow: hidden;
 }
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--br-pink), #8b5cf6);
+  background: linear-gradient(90deg, #ff5aa5, var(--br-pink));
   border-radius: 999px;
   transition: width 0.3s ease;
 }
@@ -303,9 +325,9 @@ select {
 }
 
 .alert-info {
-  background: var(--br-navy-soft);
-  color: var(--br-navy);
-  border: 1px solid #d5e3ff;
+  background: #fff0f7;
+  color: #831843;
+  border: 1px solid #f7bdd8;
 }
 
 .alert-danger {
@@ -370,12 +392,14 @@ select {
 }
 
 @keyframes bounceDot {
+
   0%,
   80%,
   100% {
     transform: translateY(0);
     opacity: 0.4;
   }
+
   40% {
     transform: translateY(-4px);
     opacity: 1;

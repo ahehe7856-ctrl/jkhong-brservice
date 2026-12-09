@@ -1,14 +1,20 @@
 import { useState } from 'react';
-import { PACKAGES, PRODUCTS, PROMOTIONS } from '../data/catalog';
+import { PACKAGES, PRODUCTS, PROMOTIONS, SERVICE_STANDARDS } from '../data/catalog';
 
 interface ProductDrawerProps {
   open: boolean;
   focusProductIds?: string[];
+  initialTab?: 'standards' | 'flavors' | 'packages' | 'promos';
   onClose: () => void;
 }
 
-export function ProductDrawer({ open, focusProductIds = [], onClose }: ProductDrawerProps) {
-  const [tab, setTab] = useState<'flavors' | 'packages' | 'promos'>('flavors');
+export function ProductDrawer({
+  open,
+  focusProductIds = [],
+  initialTab = 'flavors',
+  onClose,
+}: ProductDrawerProps) {
+  const [tab, setTab] = useState<'standards' | 'flavors' | 'packages' | 'promos'>(initialTab);
   const [query, setQuery] = useState('');
 
   if (!open) return null;
@@ -34,10 +40,10 @@ export function ProductDrawer({ open, focusProductIds = [], onClose }: ProductDr
         >
           <div>
             <h3 style={{ fontSize: 17, fontWeight: 800, color: 'var(--br-navy)' }}>
-              검수된 제품 · 알레르기 기준표
+              BR 사내 서비스 기준 · 제품 가이드
             </h3>
             <p style={{ fontSize: 12, color: 'var(--text-muted)' }}>
-              불확실할 땐 추측하지 말고 아래 데이터를 확인 후 안내하세요.
+              {SERVICE_STANDARDS.brandValue.slogan} — 불확실할 땐 추측 대신 기준표를 확인하세요.
             </p>
           </div>
           <button type="button" className="btn btn-secondary btn-sm" onClick={onClose}>
@@ -45,12 +51,20 @@ export function ProductDrawer({ open, focusProductIds = [], onClose }: ProductDr
           </button>
         </div>
 
-        <div style={{ display: 'flex', gap: 6, marginBottom: 12 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 5, marginBottom: 12 }}>
+          <button
+            type="button"
+            className={`btn btn-sm ${tab === 'standards' ? 'btn-primary' : 'btn-secondary'}`}
+            onClick={() => setTab('standards')}
+            style={{ fontSize: 11.5, padding: '6px 4px' }}
+          >
+            서비스매뉴얼
+          </button>
           <button
             type="button"
             className={`btn btn-sm ${tab === 'flavors' ? 'btn-primary' : 'btn-secondary'}`}
             onClick={() => setTab('flavors')}
-            style={{ flex: 1 }}
+            style={{ fontSize: 11.5, padding: '6px 4px' }}
           >
             플레이버·알레르기
           </button>
@@ -58,7 +72,7 @@ export function ProductDrawer({ open, focusProductIds = [], onClose }: ProductDr
             type="button"
             className={`btn btn-sm ${tab === 'packages' ? 'btn-primary' : 'btn-secondary'}`}
             onClick={() => setTab('packages')}
-            style={{ flex: 1 }}
+            style={{ fontSize: 11.5, padding: '6px 4px' }}
           >
             사이즈·보냉
           </button>
@@ -66,18 +80,99 @@ export function ProductDrawer({ open, focusProductIds = [], onClose }: ProductDr
             type="button"
             className={`btn btn-sm ${tab === 'promos' ? 'btn-primary' : 'btn-secondary'}`}
             onClick={() => setTab('promos')}
-            style={{ flex: 1 }}
+            style={{ fontSize: 11.5, padding: '6px 4px' }}
           >
-            프로모션
+            해피포인트·행사
           </button>
         </div>
 
+        {tab === 'standards' && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+            {/* 시그니처 서비스 4단계 */}
+            <div style={{ border: '1px solid var(--br-pink-border)', borderRadius: 12, padding: 12, background: '#fff9fc' }}>
+              <div style={{ fontWeight: 800, fontSize: 14, color: 'var(--br-navy)', marginBottom: 6 }}>
+                시그니처 서비스 4단계 (Have Fun!)
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+                {SERVICE_STANDARDS.signatureService.map((s) => (
+                  <div key={s.step} style={{ background: '#fff', borderRadius: 10, padding: 9, border: '1px solid var(--border)' }}>
+                    <div style={{ fontSize: 13, fontWeight: 800, color: 'var(--br-pink)' }}>
+                      {s.step}. {s.name}
+                    </div>
+                    <div style={{ fontSize: 12.5, fontWeight: 600, marginTop: 2 }}>{s.summary}</div>
+                    {s.points.map((pt, i) => (
+                      <div key={i} style={{ fontSize: 12, color: 'var(--text-sub)', marginTop: 2 }}>
+                        • {pt}
+                      </div>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* 해피스테이션 MOT 6단계 */}
+            <div style={{ border: '1px solid var(--border)', borderRadius: 12, padding: 12 }}>
+              <div style={{ fontWeight: 800, fontSize: 14, color: 'var(--br-navy)', marginBottom: 6 }}>
+                해피스테이션 MOT 6단계
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+                {SERVICE_STANDARDS.happyStationMot.map((m) => (
+                  <div key={m.step} style={{ background: '#f8f7fb', borderRadius: 9, padding: 9 }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12.5, fontWeight: 800, color: 'var(--br-navy)' }}>
+                      <span>{m.step}. {m.title}</span>
+                    </div>
+                    <div style={{ fontSize: 12.5, color: 'var(--text-main)', marginTop: 2 }}>{m.script}</div>
+                    <div style={{ fontSize: 11.5, color: 'var(--br-pink)', marginTop: 2 }}>{m.note}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* BR Service Identity & MOT 3요소 */}
+            <div style={{ border: '1px solid var(--border)', borderRadius: 12, padding: 12 }}>
+              <div style={{ fontWeight: 800, fontSize: 14, color: 'var(--br-navy)' }}>
+                {SERVICE_STANDARDS.serviceIdentity.title}
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5, marginTop: 6 }}>
+                {SERVICE_STANDARDS.serviceIdentity.items.map((item) => (
+                  <span key={item} className="badge badge-pink">{item}</span>
+                ))}
+              </div>
+              <div style={{ fontWeight: 800, fontSize: 13.5, color: 'var(--br-navy)', marginTop: 12 }}>
+                MOT 3요소 및 점포 대기 기준
+              </div>
+              {SERVICE_STANDARDS.motFramework.elements.map((el) => (
+                <div key={el.name} style={{ fontSize: 12.5, color: 'var(--text-sub)', marginTop: 3 }}>
+                  • <strong>{el.name}:</strong> {el.detail}
+                </div>
+              ))}
+              <div style={{ fontSize: 12, color: 'var(--danger)', fontWeight: 700, marginTop: 6 }}>
+                ※ {SERVICE_STANDARDS.motFramework.storeStandbyRule}
+              </div>
+            </div>
+          </div>
+        )}
+
         {tab === 'flavors' && (
           <>
+            <div style={{ background: '#f8f7fb', borderRadius: 10, padding: 10, marginBottom: 10 }}>
+              <div style={{ fontSize: 12.5, fontWeight: 800, color: 'var(--br-navy)', marginBottom: 4 }}>
+                Flavorology 4대 구분 (연간 70~85 품목 운영)
+              </div>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
+                {SERVICE_STANDARDS.flavorCategories.map((cat) => (
+                  <div key={cat.name} style={{ background: '#fff', borderRadius: 8, padding: 7, border: '1px solid var(--border)' }}>
+                    <div style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--br-pink)' }}>{cat.name}</div>
+                    <div style={{ fontSize: 11, fontWeight: 700, color: 'var(--br-navy)' }}>{cat.count}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             <input
               type="search"
               className="input-field"
-              placeholder="메뉴명 또는 알레르기(예: 견과류, 아몬드) 검색"
+              placeholder="메뉴명 또는 알레르기(예: 견과류, 아몬드, 요거트) 검색"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               style={{ marginBottom: 10, fontSize: 14, padding: '9px 12px' }}
@@ -147,7 +242,7 @@ export function ProductDrawer({ open, focusProductIds = [], onClose }: ProductDr
                   {pkg.priceRange}
                 </div>
                 <div style={{ fontSize: 12, color: 'var(--br-navy)', marginTop: 4 }}>
-                  보냉 팁: {pkg.dryIceTip}
+                  보냉·중량 팁: {pkg.dryIceTip}
                 </div>
               </div>
             ))}
@@ -156,6 +251,27 @@ export function ProductDrawer({ open, focusProductIds = [], onClose }: ProductDr
 
         {tab === 'promos' && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <div
+              style={{
+                border: '1.5px solid var(--br-pink)',
+                background: '#fff9fc',
+                borderRadius: 12,
+                padding: 12,
+              }}
+            >
+              <div style={{ fontWeight: 800, fontSize: 15, color: 'var(--br-navy)' }}>
+                {SERVICE_STANDARDS.happyPointPolicy.title}
+              </div>
+              <div style={{ fontSize: 13.5, fontWeight: 800, color: 'var(--br-pink)', marginTop: 4 }}>
+                {SERVICE_STANDARDS.happyPointPolicy.headline}
+              </div>
+              {SERVICE_STANDARDS.happyPointPolicy.rules.map((r, i) => (
+                <div key={i} style={{ fontSize: 12.5, color: 'var(--text-sub)', marginTop: 3 }}>
+                  • {r}
+                </div>
+              ))}
+            </div>
+
             {PROMOTIONS.map((promo) => (
               <div
                 key={promo.id}
@@ -182,4 +298,3 @@ export function ProductDrawer({ open, focusProductIds = [], onClose }: ProductDr
     </div>
   );
 }
-

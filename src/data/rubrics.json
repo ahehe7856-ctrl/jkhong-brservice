@@ -3,40 +3,40 @@
     {
       "id": "partner",
       "name": "파트너",
-      "subtitle": "매장 기본 응대 · 스태프",
+      "subtitle": "시그니처 서비스 · 매장 기본 절차",
       "competencyLevel": "절차 준수",
-      "learningTopic": "서비스의 기본 기준 이해 및 실행",
-      "description": "입점~퇴점 매뉴얼, 핑크 스푼 맛보기 서비스, 키오스크·호출벨 응대 순서를 정확히 익힙니다.",
+      "learningTopic": "시그니처 서비스 4단계 및 해피스테이션 MOT 6단계 실행",
+      "description": "Greet·Flavorology·Make Connections·Invite Back 흐름, 맛보기(설명 멘트 필수), 해피스테이션 MOT 6단계(중량스티커·SOM·배려 응대)를 익힙니다.",
       "color": "#FF4D8D",
       "badgeBg": "#FFF0F5"
     },
     {
       "id": "newbie",
       "name": "신입 (Trainee / A매니저)",
-      "subtitle": "지식 기반 고객 응대",
+      "subtitle": "Flavorology · 제품/결제 지식",
       "competencyLevel": "지식 기반 응대",
-      "learningTopic": "브랜드·제품 이해 기반 고객 응대",
-      "description": "알레르기 성분 정확 안내, 글로벌 브랜드·플레이버 스토리 전달 및 짧은 고객 응대 롤플레이를 연습합니다.",
+      "learningTopic": "브랜드 가치·Flavor 4대 구분·알레르기·해피포인트 기준 응대",
+      "description": "알레르기 성분 정확 안내, Flavor 4대 구분(Core/Rotating/FOM/Lighter Side), 해피포인트 100% 사용 기준(1,000원↑·100P 단위)을 연습합니다.",
       "color": "#7C3AED",
       "badgeBg": "#F5F3FF"
     },
     {
       "id": "junior",
       "name": "주니어 (B매니저)",
-      "subtitle": "상황 판단 · 맞춤 서비스",
+      "subtitle": "Make Connections · 상황 판단",
       "competencyLevel": "상황 판단",
-      "learningTopic": "고객 상황에 따른 맞춤형 서비스 실행",
-      "description": "고객 유형·니즈 파악, 제품 전문성 기반 추천, 불만 고객 공감 및 수습 절차를 판단해 실행합니다.",
+      "learningTopic": "고객 소통 기반 맞춤 추천, 페어링 및 불만 수습",
+      "description": "기분·기념일·취향을 묻는 Make Connections 소통, Lighter Side/페어링 맞춤 추천, 불만 수습 및 Invite Back 재방문 유도를 실행합니다.",
       "color": "#0284C7",
       "badgeBg": "#F0F9FF"
     },
     {
       "id": "senior",
       "name": "시니어 (S매니저 이상)",
-      "subtitle": "서비스 리딩 · 구성원 코칭",
+      "subtitle": "MOT 리딩 · SI 기반 코칭",
       "competencyLevel": "리딩·코칭",
-      "learningTopic": "프로모션 연계 리딩 및 VOC 기반 코칭",
-      "description": "매장 서비스 사례를 진단하고 구성원에게 인정과 개선 행동이 균형 잡힌 구체적 코칭 멘트를 제공합니다.",
+      "learningTopic": "MOT(하드·소프트·휴먼웨어) 관리 및 해피스테이션·VOC 코칭",
+      "description": "BR Service Identity(SI) 5대 요소와 MOT 관점에서 매장 사례를 진단하고, 인정과 구체적 스크립트가 균형 잡힌 코칭을 제공합니다.",
       "color": "#0D2B56",
       "badgeBg": "#EFF6FF"
     }
@@ -48,10 +48,10 @@
       "dimensions": [
         {
           "id": "step-order",
-          "name": "응대 단계 순서 준수",
-          "description": "입점 인사부터 맛보기, 주문/포장, 퇴점 인사까지 표준 순서를 지키는가",
+          "name": "시그니처·해피스테이션 MOT 순서 준수",
+          "description": "Greet→Flavorology→Make Connections→Invite Back 및 해피스테이션 MOT 6단계 순서를 정확히 지키는가",
           "anchors": {
-            "score4": "모든 단계가 매뉴얼 순서와 일치함",
+            "score4": "모든 단계가 사내 서비스 매뉴얼 순서와 일치함",
             "score3": "핵심 흐름은 맞으나 세부 순서 1~2개 교차",
             "score2": "주요 단계 순서가 뒤바뀌어 고객 혼선 우려",
             "score1": "표준 절차 순서와 크게 다름"
@@ -59,8 +59,8 @@
         },
         {
           "id": "service-standard",
-          "name": "인사·맛보기·안내 기준",
-          "description": "핑크 스푼 맛보기 권유 및 키오스크·호출벨 우선순위 기준 준수",
+          "name": "인사·맛보기 설명·중량스티커·배려 기준",
+          "description": "맛보기 시 제품 설명 멘트 필수, 중량스티커/SOM 호출, 휠체어·시각장애인 배려 안내 기준 준수",
           "anchors": {
             "score4": "기준 포인트 정확히 이해",
             "score3": "대체로 이해함",
@@ -77,32 +77,32 @@
       "dimensions": [
         {
           "id": "product-accuracy",
-          "name": "제품·알레르기 정보 정확성",
-          "description": "검수된 제품 데이터를 기준으로 원재료/알레르기를 정확히 안내하고, 불확실하면 확인 후 안내하는가",
+          "name": "제품·알레르기·해피포인트 정보 정확성",
+          "description": "검수된 제품/알레르기 및 해피포인트 기준(최소 1,000원 이상, 100P 단위 차감)을 정확히 안내하는가",
           "anchors": {
-            "score4": "성분·알레르기를 정확히 안내하고 안전한 대안 메뉴까지 제안",
+            "score4": "성분·알레르기 또는 결제 기준을 정확히 안내하고 안전한 대안까지 제안",
             "score3": "정확히 안내하거나 확인 후 안내하겠다고 적절히 대응",
             "score2": "'아마 없을 거예요' 등 불확실한 추측성 표현 사용",
-            "score1": "알레르기 성분을 틀리게 안내함 (재학습 필요)"
+            "score1": "알레르기 성분 또는 결제 기준을 틀리게 안내함 (재학습 필요)"
           }
         },
         {
           "id": "brand-story",
-          "name": "브랜드·플레이버 스토리 전달",
-          "description": "메뉴의 특징(맛, 식감, 브랜드 스토리)을 고객 눈높이에 맞게 매력적으로 설명하는가",
+          "name": "Flavorology · 맛보기 설명 멘트",
+          "description": "Flavor 구분(Core/Rotating/FOM/Lighter Side)과 특징을 전달하고, 맛보기 시 간단한 제품 설명을 함께하는가",
           "anchors": {
-            "score4": "맛·식감과 브랜드 스토리를 자연스럽게 연결해 기대감 형성",
+            "score4": "맛·식감·히스토리 설명과 핑크 스푼 맛보기/페어링을 자연스럽게 연결",
             "score3": "메뉴 특징을 명확히 설명함",
-            "score2": "단순 메뉴명만 나열하고 특징 설명 부족",
+            "score2": "단순 메뉴명만 나열하고 제품 설명·맛보기 연결 부족",
             "score1": "제품 설명이 부정확하거나 부재함"
           }
         },
         {
           "id": "basic-courtesy",
-          "name": "기본 응대 매너·친절도",
-          "description": "밝은 첫인사, 경청, 감사 인사 및 맛보기/마무리 안내를 지키는가",
+          "name": "Greet · Invite Back 기본 태도",
+          "description": "신속하고 밝은 Greet(환영인사)과 Invite Back(행복한 하루 되세요 등 재방문 인사)을 지키는가",
           "anchors": {
-            "score4": "인사·공감·마무리까지 따뜻하고 자연스러운 톤 유지",
+            "score4": "인사·미소·마무리 초대까지 BRing Your Smile/Fun 톤 유지",
             "score3": "친절하고 공손한 기본 응대 수행",
             "score2": "사무적이거나 인사·마무리 멘트 누락",
             "score1": "무성의하거나 방어적인 어조"
@@ -117,10 +117,10 @@
       "dimensions": [
         {
           "id": "needs-discovery",
-          "name": "고객 니즈·상황 파악",
-          "description": "방문 목적(선물/가족), 맛 취향, 이동 시간 등을 먼저 질문해 파악하는가",
+          "name": "Make Connections · 고객 니즈 파악",
+          "description": "관찰·질문·경청으로 오늘 기분, 기념일, 취향, 이동 시간 등을 먼저 파악하는가",
           "anchors": {
-            "score4": "핵심 질문 1~2개로 취향과 상황을 정확히 끌어냄",
+            "score4": "핵심 질문 1~2개로 취향과 방문 상황을 자연스럽게 끌어냄",
             "score3": "상황에 맞는 기본 질문을 시도함",
             "score2": "질문 없이 일방적으로 인기 메뉴만 나열",
             "score1": "고객 상황을 무시하거나 방치함"
@@ -128,11 +128,11 @@
         },
         {
           "id": "tailored-recommendation",
-          "name": "상황 맞춤형 추천·전문성",
-          "description": "파악한 니즈에 맞춰 제품·사이즈·맛보기 스푼·보냉 포장을 적시에 제안하는가",
+          "name": "Flavorology 맞춤 추천 · Invite Back",
+          "description": "니즈에 맞는 메뉴(Lighter Side·페어링 포함), 맛보기+설명, 보냉/해피포인트 및 재방문 인사를 연결하는가",
           "anchors": {
-            "score4": "취향에 맞는 2~3종 추천 + 맛보기 권유/보냉 안내까지 완결",
-            "score3": "상황에 어울리는 메뉴를 적절히 추천함",
+            "score4": "맞춤 추천 + 맛보기 설명 + 보냉/이벤트·재방문 초대(Invite Back)까지 완결",
+            "score3": "상황에 어울리는 메뉴와 안내를 적절히 제공함",
             "score2": "취향과 무관한 일반 추천에 그침",
             "score1": "추천 부재 또는 부적절한 안내"
           }
@@ -142,7 +142,7 @@
           "name": "불만 수습 · 공감 순서",
           "description": "불편 발생 시 '공감·사과 → 사실 확인 → 신속한 해결책 제시' 순서를 지키는가",
           "anchors": {
-            "score4": "진심 어린 공감 후 사실 확인과 구체적 대안(교환/재제조/보상)을 즉시 안내",
+            "score4": "진심 어린 공감 후 사실 확인과 구체적 대안(교환/재제조/보냉 보완)을 즉시 안내",
             "score3": "사과와 해결책 제시는 했으나 확인/안내 연결이 다소 아쉬움",
             "score2": "사과보다 상황 설명이나 변명이 먼저 나옴",
             "score1": "고객 감정을 악화시키거나 책임을 회피함"
@@ -156,10 +156,10 @@
       "dimensions": [
         {
           "id": "problem-diagnosis",
-          "name": "핵심 원인 진단",
-          "description": "사례 속 직원 응대의 잘한 점과 근본적인 문제점(절차·안전·공감 누락)을 정확히 짚는가",
+          "name": "MOT(하드·소프트·휴먼웨어) 원인 진단",
+          "description": "사례 속 직원의 문제(휴먼웨어 태도, 해피스테이션/중량스티커 프로세스 등)를 정확히 짚는가",
           "anchors": {
-            "score4": "고객 관점과 매장 기준 양면에서 핵심 원인을 정확히 진단",
+            "score4": "고객 경험(MOT)과 매장 기준 양면에서 핵심 원인을 정확히 진단",
             "score3": "표면적인 문제점은 짚어냄",
             "score2": "단편적이거나 쟁점에서 벗어난 지적",
             "score1": "문제 진단 없이 일반론만 언급"
@@ -167,10 +167,10 @@
         },
         {
           "id": "coaching-specificity",
-          "name": "코칭 멘트의 구체성·균형",
-          "description": "감정적 비난이나 추상적 지시('잘하세요') 대신 인정 + 구체적 대체 행동/멘트를 제시하는가",
+          "name": "코칭 멘트의 구체성·균형 (BRing Your Teamwork)",
+          "description": "감정적 지적 대신 직원 강점 인정 + 바로 쓸 수 있는 대체 스크립트/행동을 제시하는가",
           "anchors": {
-            "score4": "직원 노력 인정 + 바로 쓸 수 있는 구체적 응대 스크립트와 행동 제시",
+            "score4": "직원 노력 인정 + 현장에서 즉시 쓸 구체적 응대 스크립트와 행동 제시",
             "score3": "인정과 개선점이 포함되었으나 예시 멘트가 다소 부족",
             "score2": "'다음부터 조심하세요' 등 추상적 지시에 그침",
             "score1": "비난 위주이거나 코칭 효과가 없음"
@@ -178,10 +178,10 @@
         },
         {
           "id": "operation-promotion-link",
-          "name": "운영·프로모션·VOC 연계",
-          "description": "피크타임 운영, 프로모션 차별화(31데이/이달의 맛), VOC 재발 방지와 연결하는가",
+          "name": "해피스테이션·프로모션·VOC 운영 연계",
+          "description": "해피스테이션 MOT 6단계, 점포 대기 태도, 프로모션(31데이/FOM), VOC 재발 방지와 연결하는가",
           "anchors": {
-            "score4": "매장 동선·프로모션 연계 또는 팀 차원의 재발 방지 행동까지 제안",
+            "score4": "매장 동선·해피스테이션·프로모션 연계 또는 팀 차원의 재발 방지 기준까지 제안",
             "score3": "프로모션이나 매장 상황을 일부 반영함",
             "score2": "단일 대화 수정에만 머무름",
             "score1": "매장 운영/프로모션 맥락이 전혀 없음"
@@ -191,4 +191,3 @@
     }
   }
 }
-

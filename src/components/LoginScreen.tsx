@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react';
+import brLogo from '../assets/br-logo.png';
 import { RANKS } from '../data/catalog';
 import type { RankId, UserProfile } from '../types';
 import { CheckCircleIcon, SparklesIcon } from './Icons';
@@ -30,19 +31,34 @@ export function LoginScreen({ initialUser, onStart }: LoginScreenProps) {
   return (
     <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       <section className="card card-highlight">
-        <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
-          <span className="badge badge-pink">
-            <SparklesIcon width={13} height={13} /> 직영점 서비스 시뮬레이터
-          </span>
-          <span className="badge badge-navy">5~10분 학습</span>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
+          <div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
+              <span className="badge badge-pink">
+                <SparklesIcon width={13} height={13} /> 직영점 서비스 시뮬레이터
+              </span>
+              <span className="badge badge-navy">5~10분 학습</span>
+            </div>
+            <h1 style={{ fontSize: 22, fontWeight: 800, color: 'var(--br-navy)', lineHeight: 1.3 }}>
+              배스킨라빈스
+              <br />
+              서비스 레벨업{' '}
+              <span style={{ color: 'var(--br-pink)', fontWeight: 900 }}>(BR LEVEL-UP)</span>
+            </h1>
+          </div>
+          <img
+            src={brLogo}
+            alt="Baskin-Robbins 로고"
+            style={{
+              width: 84,
+              height: 84,
+              objectFit: 'contain',
+              flexShrink: 0,
+            }}
+          />
         </div>
-        <h1 style={{ fontSize: 22, fontWeight: 800, color: 'var(--br-navy)', lineHeight: 1.3 }}>
-          배스킨라빈스
-          <br />
-          서비스 레벨업 (BR Level-Up)
-        </h1>
         <p style={{ fontSize: 13.5, color: 'var(--text-sub)', marginTop: 8 }}>
-          직급에 맞는 실제 고객 응대 상황을 안전하게 반복 연습하고, AI 코치의 즉시 피드백을 받아보세요.
+          <strong>“We make people happy”</strong> · 한 달 31일 내내 새로운 맛을 선사하는 배스킨라빈스의 시그니처 서비스를 안전하게 반복 연습하고 AI 코치의 즉시 피드백을 받아보세요.
         </p>
       </section>
 

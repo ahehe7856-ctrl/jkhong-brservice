@@ -163,8 +163,8 @@ export function App() {
   };
 
   const screenTitleMap: Record<AppScreen, string> = {
-    login: 'BR Service Level-Up',
-    home: '연습 홈',
+    login: 'BR LEVEL-UP',
+    home: 'BR LEVEL-UP · 연습 홈',
     diagnostic: diagnosticType === 'pre' ? '사전 진단' : '사후 진단',
     'partner-sequence': '파트너 시뮬레이션',
     'newbie-quiz': '신입 제품 퀴즈',

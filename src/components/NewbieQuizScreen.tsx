@@ -63,7 +63,7 @@ export function NewbieQuizScreen({ scenario, onProceedToRoleplay }: NewbieQuizSc
             onClick={() => setDrawerOpen(true)}
             style={{ minHeight: 30, fontSize: 12 }}
           >
-            <BookOpenIcon width={14} height={14} /> 제품 기준표
+            <BookOpenIcon width={14} height={14} /> BR 서비스·제품 기준표
           </button>
         </div>
         <div className="progress-track">

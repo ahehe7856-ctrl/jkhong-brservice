@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import brLogo from '../assets/br-logo.png';
 import { getRankMeta } from '../data/catalog';
 import type { AppScreen, UserProfile } from '../types';
 import { ArrowLeftIcon, ChartIcon, HomeIcon, WrenchIcon } from './Icons';
@@ -39,19 +40,19 @@ export function Layout({
               className="btn-ghost"
               onClick={onBack}
               aria-label="뒤로 가기"
-              style={{ padding: '4px 6px', minHeight: 34 }}
+              style={{ padding: '4px 6px', minHeight: 34, color: '#ffffff' }}
             >
               <ArrowLeftIcon />
             </button>
           ) : (
-            <div className="brand-pill">BR</div>
+            <img src={brLogo} alt="Baskin-Robbins 로고" className="brand-logo-img" />
           )}
           <div>
-            <div style={{ fontSize: 15, fontWeight: 800, color: 'var(--br-navy)', lineHeight: 1.2 }}>
-              {title ?? 'BR Service Level-Up'}
+            <div className="header-brand-title">
+              {title ?? 'BR LEVEL-UP'}
             </div>
             {user && rankMeta && (
-              <div style={{ fontSize: 11, color: 'var(--text-muted)' }}>
+              <div style={{ fontSize: 11, color: 'rgba(255, 255, 255, 0.9)', fontWeight: 600 }}>
                 {user.nameOrId} · {rankMeta.name}
               </div>
             )}
@@ -63,7 +64,14 @@ export function Layout({
             type="button"
             className="btn btn-secondary btn-sm"
             onClick={onSwitchRank}
-            style={{ fontSize: 12, padding: '4px 10px', minHeight: 32 }}
+            style={{
+              fontSize: 12,
+              padding: '4px 10px',
+              minHeight: 32,
+              color: 'var(--br-pink)',
+              background: '#ffffff',
+              borderColor: 'transparent',
+            }}
           >
             직급/사용자 변경
           </button>

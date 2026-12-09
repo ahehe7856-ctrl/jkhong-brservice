@@ -2,6 +2,7 @@ import productsData from '../data/products.json';
 import rubricsData from '../data/rubrics.json';
 import scenariosData from '../data/scenarios.json';
 import diagnosticsData from '../data/diagnostics.json';
+import serviceStandardsData from '../data/serviceStandards.json';
 import type {
   DiagnosticQuestion,
   PackageInfo,
@@ -33,6 +34,8 @@ export const PERSONA_SITUATIONS: PersonaSituation[] = scenariosData.personas
 
 export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] =
   diagnosticsData.questions as DiagnosticQuestion[];
+
+export const SERVICE_STANDARDS = serviceStandardsData;
 
 export function getRankMeta(rankId: RankId): RankMeta {
   return RANKS.find((r) => r.id === rankId) ?? RANKS[0];

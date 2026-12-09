@@ -169,7 +169,7 @@ export function RoleplayScreen({
             onClick={() => setDrawerOpen(true)}
             style={{ minHeight: 32, fontSize: 12 }}
           >
-            <BookOpenIcon width={14} height={14} /> 제품·알레르기 기준표
+            <BookOpenIcon width={14} height={14} /> BR 서비스·제품 기준표
           </button>
           {turnCount === 0 && (
             <button

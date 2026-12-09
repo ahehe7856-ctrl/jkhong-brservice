@@ -5,8 +5,8 @@
       "name": "엄마는 외계인",
       "englishName": "Puss in Boots",
       "category": "signature",
-      "flavorSummary": "밀크 초콜릿, 다크 초콜릿, 화이트 무스 세 가지 아이스크림에 바삭한 초코볼이 들어간 시그니처 플레이버",
-      "brandStory": "한국 배스킨라빈스 부동의 인기 1위 플레이버로, 각기 다른 초콜릿 3종과 프레첼 초코볼의 대비되는 식감이 특징입니다.",
+      "flavorSummary": "밀크 초콜릿, 다크 초콜릿, 화이트 무스 세 가지 아이스크림에 바삭한 초코볼이 들어간 BR 대표 플레이버",
+      "brandStory": "1년 내내 사랑받는 대표 제품(Core) 중 부동의 인기 1위로, 세 가지 초콜릿 레이어와 프레첼 초코볼의 대비되는 식감이 특징입니다.",
       "allergens": ["우유", "대두", "밀"],
       "hasNuts": false,
       "recommendedFor": ["진한 초콜릿 선호", "아이 동반 가족", "호불호 적은 베스트 메뉴"]
@@ -16,7 +16,7 @@
       "name": "아몬드 봉봉",
       "englishName": "Almond Bonbon",
       "category": "signature",
-      "flavorSummary": "부드러운 바닐라 향 아이스크림에 밀크 초콜릿 리본과 로스티드 아몬드가 어우러진 메뉴",
+      "flavorSummary": "부드러운 바닐라 향 아이스크림에 밀크 초콜릿 리본과 로스티드 아몬드가 어우러진 대표 메뉴",
       "brandStory": "클래식한 바닐라 베이스에 큼직한 구운 아몬드 토핑으로 고소한 식감을 살린 스테디셀러입니다.",
       "allergens": ["우유", "대두", "아몬드(견과류)"],
       "hasNuts": true,
@@ -40,7 +40,7 @@
       "englishName": "Twinberry Cheesecake",
       "category": "signature",
       "flavorSummary": "치즈케이크 아이스크림에 상큼한 블루베리·스트로베리 리본과 치즈케이크 큐브가 들어간 맛",
-      "brandStory": "부드러운 치즈 풍미와 두 가지 베리류의 산뜻한 조화가 돋보이는 디저트형 플레이버입니다.",
+      "brandStory": "부드러운 치즈 풍미와 두 가지 베리류의 산뜻한 조화가 돋보이는 디저트형 대표 제품입니다.",
       "allergens": ["우유", "대두", "밀", "계란"],
       "hasNuts": false,
       "recommendedFor": ["치즈케이크 선호", "상큼달콤한 맛", "디저트 느낌 선호"]
@@ -61,11 +61,22 @@
       "name": "레인보우 샤베트",
       "englishName": "Rainbow Sherbet",
       "category": "sorbet",
-      "flavorSummary": "파인애플, 오렌지, 라즈베리 세 가지 과일 맛이 상큼하게 어우러진 샤베트",
-      "brandStory": "유지방 부담이 적고 과일 본연의 청량감이 뛰어나 여름철 및 깔끔한 입가심용으로 추천됩니다.",
+      "flavorSummary": "파인애플, 오렌지, 라즈베리 세 가지 과일 맛이 상큼하게 어우러진 가벼운 샤베트",
+      "brandStory": "유지방 부담이 적고 과일 본연의 청량감이 뛰어나 가볍게 즐기는 고객 및 깔끔한 입가심용으로 추천됩니다.",
       "allergens": ["우유"],
       "hasNuts": false,
       "recommendedFor": ["묵직한 크림이 부담스러운 고객", "견과류·밀 알레르기 대안", "상큼한 맛"]
+    },
+    {
+      "id": "yogurt-31",
+      "name": "31요거트 (Lighter Side)",
+      "englishName": "31 Yogurt",
+      "category": "sorbet",
+      "flavorSummary": "유산균이 살아있는 부드럽고 상큼한 저지방 요거트 아이스크림 (Lighter Side 대표)",
+      "brandStory": "웰빙 트렌드를 반영한 Lighter Side(저지방·무지방·설탕 무첨가·요거트) 제품군으로 가볍게 즐기기 좋습니다.",
+      "allergens": ["우유"],
+      "hasNuts": false,
+      "recommendedFor": ["저지방·웰빙·가벼운 맛 선호", "견과류 알레르기 대안", "어린이/성인 모두 선호"]
     },
     {
       "id": "pistachio-almond",
@@ -108,7 +119,7 @@
       "englishName": "Shooting Star",
       "category": "seasonal",
       "flavorSummary": "톡톡 터지는 팝핑 캔디와 체리 시럽, 블루베리 바닐라 아이스크림의 재미있는 조화",
-      "brandStory": "입안에서 톡톡 터지는 즐거움을 전달하는 배스킨라빈스의 대표 Fun 플레이버입니다.",
+      "brandStory": "인기 FOM에서 로테이션/시그니처로 자리 잡은 Fun 플레이버로, 입안에서 톡톡 터지는 즐거움을 전달합니다.",
       "allergens": ["우유", "대두"],
       "hasNuts": false,
       "recommendedFor": ["어린이 고객", "톡톡 튀는 재미있는 식감"]
@@ -125,40 +136,39 @@
       "name": "파인트 (Pint)",
       "scoops": "3가지 맛 (320g)",
       "priceRange": "1~2인용 소형 핸드팩",
-      "dryIceTip": "이동 시간에 맞춰 드라이아이스 기본 30분~1시간 단위 안내"
+      "dryIceTip": "중량스티커 필수 부착(스티커 불가 시 구두 중량 안내) + 이동 시간 기준 드라이아이스 안내"
     },
     {
       "name": "쿼터 (Quarter)",
       "scoops": "4가지 맛 (620g)",
       "priceRange": "2~3인 가족·선물용 인기 사이즈",
-      "dryIceTip": "보냉백 추가 여부 및 이동 시간(최대 2~3시간 내외) 확인 필수"
+      "dryIceTip": "중량스티커 필수 부착 + 보냉백 추가 여부 및 이동 시간 확인 필수"
     },
     {
       "name": "패밀리 (Family)",
       "scoops": "5가지 맛 (960g)",
       "priceRange": "3~4인 가족 모임용",
-      "dryIceTip": "31데이 등 프로모션 시 하프갤론 업그레이드 혜택 연계 가능"
+      "dryIceTip": "중량스티커 필수 부착 · 31데이 시 하프갤론 업그레이드 연계 가능"
     },
     {
       "name": "하프갤론 (Half Gallon)",
       "scoops": "6가지 맛 (1,200g)",
       "priceRange": "대용량 홈파티·행사·선물용",
-      "dryIceTip": "무게가 있으므로 스푼 개수, 냅킨, 보냉 포장 꼼꼼히 확인"
+      "dryIceTip": "중량스티커 부착, 인원수별 스푼·냅킨, 보냉 포장 꼼꼼히 확인"
     }
   ],
   "promotions": [
     {
       "id": "promo-31day",
       "title": "31데이 (매월 31일)",
-      "summary": "패밀리 사이즈 구매 시 하프갤론으로 무료 사이즈업 혜택 제공 (자사 앱·해피포인트 연계)",
-      "serviceTip": "대기 줄이 길어지므로 키오스크/해피오더 안내와 동시에 '6가지 맛 중 신제품·맛보기'를 먼저 제안하면 주문 속도와 만족도를 동시에 높일 수 있습니다."
+      "summary": "패밀리 사이즈 구매 시 하프갤론으로 무료 사이즈업 혜택 제공 (해피앱 연계)",
+      "serviceTip": "해피스테이션 이용 안내와 함께 해피포인트 상시 100% 사용(1,000원 이상·100P 단위), 이달의 맛(FOM) 조합을 제안하면 대기 만족도가 높아집니다."
     },
     {
       "id": "promo-fom",
-      "title": "이달의 맛 (Flavor of the Month)",
-      "summary": "매월 1일 출시되는 시즌 한정 신제품, 싱글레귤러 구매 시 500원 추가하면 더블주니어로 업그레이드 가능",
-      "serviceTip": "신제품 특징(식감·주원료)을 한 문장으로 먼저 소개하고 핑크 스푼 맛보기를 권유하세요."
+      "title": "FOM 이달의 맛 (Flavor of the Month)",
+      "summary": "매월 1일 출시되는 신제품(연 12품목), 싱글레귤러 구매 시 500원 추가하면 더블주니어 업그레이드 가능",
+      "serviceTip": "Flavorology 원칙에 따라 맛보기 스푼 제공 시 신제품 특징을 설명하는 한 마디 멘트를 반드시 함께 전달하세요."
     }
   ]
 }
-

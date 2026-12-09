@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { getRankMeta } from '../data/catalog';
 import { MAX_DAILY_AI_CALLS } from '../services/storage';
 import type {
@@ -6,7 +7,8 @@ import type {
   SessionRecord,
   UserProfile,
 } from '../types';
-import { AlertTriangleIcon, CheckCircleIcon, SparklesIcon } from './Icons';
+import { AlertTriangleIcon, BookOpenIcon, CheckCircleIcon, SparklesIcon } from './Icons';
+import { ProductDrawer } from './ProductDrawer';
 
 interface HomeScreenProps {
   user: UserProfile;
@@ -36,6 +38,7 @@ export function HomeScreen({
   onSelectScenario,
   onStartDiagnostic,
 }: HomeScreenProps) {
+  const [guideOpen, setGuideOpen] = useState(false);
   const rankMeta = getRankMeta(user.rankId);
 
   const getScenarioStats = (scenarioId: string) => {
@@ -103,6 +106,15 @@ export function HomeScreen({
         <div className="progress-track">
           <div className="progress-fill" style={{ width: `${progressPct}%` }} />
         </div>
+
+        <button
+          type="button"
+          className="btn btn-secondary btn-sm btn-block"
+          onClick={() => setGuideOpen(true)}
+          style={{ marginTop: 10 }}
+        >
+          <BookOpenIcon width={15} height={15} /> BR 사내 서비스 기준 · 제품/해피포인트 가이드 보기
+        </button>
       </section>
 
       {/* 사전 · 사후 진단 카드 */}
@@ -224,6 +236,12 @@ export function HomeScreen({
           );
         })}
       </section>
+
+      <ProductDrawer
+        open={guideOpen}
+        initialTab="standards"
+        onClose={() => setGuideOpen(false)}
+      />
     </div>
   );
 }

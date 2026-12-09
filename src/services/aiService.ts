@@ -1,4 +1,4 @@
-import { PRODUCTS, RUBRICS } from '../data/catalog';
+import { PRODUCTS, RUBRICS, SERVICE_STANDARDS } from '../data/catalog';
 import type {
   ChatMessage,
   CustomerPersona,
@@ -120,6 +120,7 @@ export async function fetchSessionEvaluation(params: {
         safetyCheckAllergen: Boolean(params.scenario.roleplay?.safetyCheckAllergen),
         rubric,
         products: PRODUCTS,
+        serviceStandards: SERVICE_STANDARDS,
         coachingCase: params.scenario.coachingCase,
         coachingInput: params.coachingInput,
         messages: params.messages.map((m) => ({ role: m.role, text: m.text })),
